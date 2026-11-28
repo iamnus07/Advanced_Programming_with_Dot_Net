@@ -1,0 +1,17 @@
+
+<table class="table table-bordered">
+    <tr>
+        <th>BookId</th>
+        <th>Title</th>
+        <th>Author</th>
+    </tr>
+    @foreach (var book in Model)
+    {
+        <tr>
+            <td>@book.BookId</td>
+            <td>@book.Title</td>
+            <td>@book.Author</td>
+        </tr>
+    }
+
+</table>

@@ -1,0 +1,57 @@
+﻿@{
+    ViewData["Title"] = "View Example";
+
+    int start = Int32.Parse(ViewBag.Start.ToString());
+    int end = Int32.Parse(ViewBag.End.ToString());
+}
+
+<p>paragraph 1</p>
+<div>@Model</div>
+<div>div1</div>
+
+<ul>
+    @for (int i = start; i <= end; i++)
+    {
+        <li>@i</li>
+    }
+</ul>
+
+<table class="table table-bordered">
+    @for (int i = start; i <= end; i++)
+    {
+        <tr>
+            <td>Row @i</td>
+        </tr>
+    }
+</table>
+
+@section Submenu {
+    <ul class="nav nav-pills">
+        <li class="nav-item">
+            <a class="nav-link"
+               asp-area=""
+               asp-controller="ViewExample"
+               asp-action="Index">
+                View Example
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link"
+               asp-area=""
+               asp-controller="ViewExample"
+               asp-action="ViewDataExample">
+                ViewData Example
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link"
+               asp-area=""
+               asp-controller="ViewExample"
+               asp-action="ViewBagExample">
+                ViewBag Example
+            </a>
+        </li>
+    </ul>
+}

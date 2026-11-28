@@ -1,0 +1,48 @@
+﻿
+@model List<TestTable>
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">
+        @TempData["Error"].ToString()
+    </div>
+}
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Success"].ToString()
+    </div>
+}
+
+
+
+<div class="row">
+    <div class="col-md-6">
+        <h4>Department List</h4>
+    </div>
+    <div class="col-md-6">
+        <a  asp-controller="Department" asp-action="Create" class="btn btn-primary float-right">Create Department</a>
+    </div>
+
+</div>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Actions</th>
+    </tr>
+    
+    @foreach(var Dept in Model)
+    {
+        <tr>
+            <td>@Dept.Id</td>
+            <td>@Dept.Name</td>
+            <td>
+                <a asp-controller="Department" asp-action="Edit" asp-route-Did="@Dept.Id" class="btn btn-primary float-right">Edit</a>
+                <a asp-controller="Department" asp-action="Delete" asp-route-Did="@Dept.Id" class="btn btn-secondary float-right">Delete</a>
+            </td>
+        </tr>
+    }
+</table>

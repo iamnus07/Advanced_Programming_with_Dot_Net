@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\companyManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F649DE7F-87B0-48AC-A7A4-5D0B38937B05}|companyManagement\\companyManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\companymanagement\\companymanagement\\views\\emp\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F649DE7F-87B0-48AC-A7A4-5D0B38937B05}|companyManagement\\companyManagement.csproj|solutionrelative:companymanagement\\views\\emp\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\firstEntity\\firstEntity\\Views\\Department\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F649DE7F-87B0-48AC-A7A4-5D0B38937B05}|companyManagement\\companyManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\companymanagement\\companymanagement\\controllers\\empcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F649DE7F-87B0-48AC-A7A4-5D0B38937B05}|companyManagement\\companyManagement.csproj|solutionrelative:companymanagement\\controllers\\empcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F649DE7F-87B0-48AC-A7A4-5D0B38937B05}|companyManagement\\companyManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\companymanagement\\companymanagement\\views\\emp\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F649DE7F-87B0-48AC-A7A4-5D0B38937B05}|companyManagement\\companyManagement.csproj|solutionrelative:companymanagement\\views\\emp\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F649DE7F-87B0-48AC-A7A4-5D0B38937B05}|companyManagement\\companyManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\companymanagement\\companymanagement\\views\\emp\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F649DE7F-87B0-48AC-A7A4-5D0B38937B05}|companyManagement\\companyManagement.csproj|solutionrelative:companymanagement\\views\\emp\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F649DE7F-87B0-48AC-A7A4-5D0B38937B05}|companyManagement\\companyManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\companymanagement\\companymanagement\\data\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F649DE7F-87B0-48AC-A7A4-5D0B38937B05}|companyManagement\\companyManagement.csproj|solutionrelative:companymanagement\\data\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\firstEntity\\firstEntity\\Views\\Department\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\firstEntity\\firstEntity\\Views\\Department\\Edit.cshtml",
+              "RelativeDocumentMoniker": "..\\firstEntity\\firstEntity\\Views\\Department\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\firstEntity\\firstEntity\\Views\\Department\\Edit.cshtml",
+              "RelativeToolTip": "..\\firstEntity\\firstEntity\\Views\\Department\\Edit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T15:44:20.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\companyManagement\\companyManagement\\Views\\emp\\Edit.cshtml",
+              "RelativeDocumentMoniker": "companyManagement\\Views\\emp\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\companyManagement\\companyManagement\\Views\\emp\\Edit.cshtml*",
+              "RelativeToolTip": "companyManagement\\Views\\emp\\Edit.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T15:37:37.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\companyManagement\\companyManagement\\Data\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "companyManagement\\Data\\Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\companyManagement\\companyManagement\\Data\\Entities\\Employee.cs",
+              "RelativeToolTip": "companyManagement\\Data\\Entities\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T15:21:33.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\companyManagement\\companyManagement\\Views\\emp\\Create.cshtml",
+              "RelativeDocumentMoniker": "companyManagement\\Views\\emp\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\companyManagement\\companyManagement\\Views\\emp\\Create.cshtml",
+              "RelativeToolTip": "companyManagement\\Views\\emp\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T15:16:38.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\firstEntity\\firstEntity\\Views\\Department\\Create.cshtml",
+              "RelativeDocumentMoniker": "..\\firstEntity\\firstEntity\\Views\\Department\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\firstEntity\\firstEntity\\Views\\Department\\Create.cshtml",
+              "RelativeToolTip": "..\\firstEntity\\firstEntity\\Views\\Department\\Create.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T15:15:26.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\companyManagement\\companyManagement\\Views\\emp\\Index.cshtml",
+              "RelativeDocumentMoniker": "companyManagement\\Views\\emp\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\companyManagement\\companyManagement\\Views\\emp\\Index.cshtml",
+              "RelativeToolTip": "companyManagement\\Views\\emp\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABwAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T14:44:08.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "empController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\companyManagement\\companyManagement\\Controllers\\empController.cs",
+              "RelativeDocumentMoniker": "companyManagement\\Controllers\\empController.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\companyManagement\\companyManagement\\Controllers\\empController.cs*",
+              "RelativeToolTip": "companyManagement\\Controllers\\empController.cs*",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwD8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T14:42:51.093Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

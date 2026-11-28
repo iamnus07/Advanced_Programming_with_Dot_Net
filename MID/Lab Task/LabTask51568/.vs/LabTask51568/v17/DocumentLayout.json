@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\LabTask51568\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97DF54C0-824E-4CA3-93FC-F41D5259B7EC}|LabTask51568\\LabTask51568.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\labtask51568\\labtask51568\\views\\employee\\employeeregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97DF54C0-824E-4CA3-93FC-F41D5259B7EC}|LabTask51568\\LabTask51568.csproj|solutionrelative:labtask51568\\views\\employee\\employeeregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeRegister.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\LabTask51568\\LabTask51568\\Views\\Employee\\EmployeeRegister.cshtml",
+              "RelativeDocumentMoniker": "LabTask51568\\Views\\Employee\\EmployeeRegister.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\LabTask51568\\LabTask51568\\Views\\Employee\\EmployeeRegister.cshtml",
+              "RelativeToolTip": "LabTask51568\\Views\\Employee\\EmployeeRegister.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-15T00:41:35.816Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

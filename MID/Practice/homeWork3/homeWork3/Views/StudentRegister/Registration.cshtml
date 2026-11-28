@@ -1,0 +1,73 @@
+﻿@model StudentModel
+
+@* @Model.name
+@Model.age
+@Model.pass
+@Model.mail *@
+
+
+
+<h2 class="text-center text-primary fw-bold mb-4">Student Registration Form</h2>
+
+<form method="post" class="container p-4 bg-white shadow rounded-4" style="max-width: 500px;">
+    <div asp-validation-summary="ModelOnly" ></div>
+    @* all *@
+
+    <div class="mb-3">
+        @* <label class="form-label fw-semibold">Username:</label> *@
+        @* <input type="text" name="name" class="form-control" placeholder="Enter your username" value="@Model.name"/> *@
+        <label class="form-label fw-semibold" asp-for="name"></label>
+        <input type="text" name="name" class="form-control" placeholder="Enter your name" asp-for="name"/>
+        <span asp-validation-for="name" class="bg-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label fw-semibold" asp-for="mail"></label>
+        <input type="email" name="mail" class="form-control" placeholder="Enter your email" asp-for="mail" />
+        <span asp-validation-for="mail" class="bg-danger"></span>
+
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label fw-semibold" asp-for="gender"></label>
+        <select class="form-select" asp-for="gender" asp-items="ViewBag.GenderList">
+            <option selected="selected" disabled="disabled">Please Enter a Gender</option>
+
+
+       </select>
+        <span asp-validation-for="gender" class="bg-danger"></span>
+
+    </div>
+
+    <div class="mb-3">
+        @* @Html.LabelFor(m=>m.age)
+        @Html.TextBoxFor(m=>m.age) *@
+
+        <label class="form-label fw-semibold" asp-for="age"></label>
+        <input type="number" name="age" class="form-control" placeholder="Enter your age" asp-for="age"/>
+        <span asp-validation-for="age" class="bg-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label fw-semibold" asp-for="DateOfBirth"></label>
+        <input type="datetime-local" name="DateOfBirth " class="form-control" placeholder="Enter your DOB" asp-for="DateOfBirth" />
+        <span asp-validation-for="DateOfBirth" class="bg-danger"></span>
+
+    </div>
+
+    <div class="mb-4">
+        <label class="form-label fw-semibold" asp-for="pass"></label>
+        <input type="password" name="pass" class="form-control" placeholder="Enter your password" asp-for="pass" />
+        <span asp-validation-for="pass" class="bg-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100 fw-semibold">Submit</button>
+
+</form>
+
+@* for the client side validation *@
+
+ @section Scripts
+ {
+     @Html.Partial("_validationScriptsPartial")
+ }

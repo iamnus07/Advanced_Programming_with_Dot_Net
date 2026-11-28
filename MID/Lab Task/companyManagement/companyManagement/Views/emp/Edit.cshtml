@@ -1,0 +1,32 @@
+﻿@model Employee
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Success"].ToString()
+    </div>
+}
+
+<h4> Edit Employee</h4>
+
+<form method="post" asp-controller="emp" asp-action="Edit">
+    <div class=" mb-3">
+        <label asp-for="EmployeeId" class="form-label"></label>
+        <input readonly="readonly" asp-for="EmployeeId" class="form-control" />
+        <span asp-validation-for="EmployeeId" class="bg-danger"></span>
+    </div>
+    <div class=" mb-3">
+        <label asp-for="EmployeeName" class="form-label"></label>
+        <input type="text" asp-for="EmployeeName" class="form-control"/>
+        <span asp-validation-for="EmployeeName" class="bg-danger"></span>
+    </div>
+    <div class=" mb-3">
+        <label asp-for="Department" class="form-label"></label>
+        <input type="text" asp-for="Department" class="form-control"/>
+        <span asp-validation-for="Department" class="bg-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-info">Save</button>
+</form>
+
+

@@ -1,0 +1,26 @@
+﻿@model TestTable
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Success"].ToString()
+    </div>
+}
+
+<h4> Create Department</h4>
+
+<form method="post" asp-controller="Department" asp-action="Edit">
+    <div class=" mb-3">
+        <label asp-for="Id" class="form-label"></label>
+        <input readonly="readonly" asp-for="Id" class="form-control" />
+        <span asp-validation-for="Id" class="bg-danger"></span>
+    </div>
+    <div class=" mb-3">
+        <label asp-for="Name" class="form-label"></label>
+        <input type="text" asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="bg-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-info">Save</button>
+</form>
+

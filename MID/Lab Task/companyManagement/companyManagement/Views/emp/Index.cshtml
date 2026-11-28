@@ -1,0 +1,33 @@
+﻿@model List<Employee>
+
+<div class="row">
+    <div class="col-md-10">
+        <h4 class="text-center">Employee List</h4>
+    </div>
+    <div class="col-md-2">
+        <a asp-controller="emp" asp-action="Create" class="btn btn-primary float-right">Create Employee</a>
+    </div>
+</div>
+
+
+
+<table class="table table-bordered">
+    <tr>
+        <th>Employee Id</th>
+        <th>Employee Name</th>
+        <th>Department</th>
+        <th>Actions</th>
+    </tr>
+    @foreach(var emp in Model)
+    {
+        <tr>
+            <td>@emp.EmployeeId</td>
+            <td>@emp.EmployeeName</td>
+            <td>@emp.Department</td>
+            <td>
+                <a asp-controller="emp" asp-action="Edit" asp-route-Eid="@emp.EmployeeId" class="btn btn-primary float-right">Edit</a>
+                <a asp-controller="emp" asp-action="Delete" asp-route-Eid="@emp.EmployeeId" class="btn btn-secondary float-right">Delete</a>
+        </tr>
+    }
+
+</table>

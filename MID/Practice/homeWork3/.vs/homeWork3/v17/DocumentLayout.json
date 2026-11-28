@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\homeWork3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{627990C8-34E0-4D4A-9414-90B549638266}|homeWork3\\homeWork3.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\homework3\\homework3\\views\\studentregister\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{627990C8-34E0-4D4A-9414-90B549638266}|homeWork3\\homeWork3.csproj|solutionrelative:homework3\\views\\studentregister\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{627990C8-34E0-4D4A-9414-90B549638266}|homeWork3\\homeWork3.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\homework3\\homework3\\views\\studentregister\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{627990C8-34E0-4D4A-9414-90B549638266}|homeWork3\\homeWork3.csproj|solutionrelative:homework3\\views\\studentregister\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\homeWork3\\homeWork3\\Views\\StudentRegister\\Success.cshtml",
+              "RelativeDocumentMoniker": "homeWork3\\Views\\StudentRegister\\Success.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\homeWork3\\homeWork3\\Views\\StudentRegister\\Success.cshtml",
+              "RelativeToolTip": "homeWork3\\Views\\StudentRegister\\Success.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-25T05:48:21.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Registration.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\homeWork3\\homeWork3\\Views\\StudentRegister\\Registration.cshtml",
+              "RelativeDocumentMoniker": "homeWork3\\Views\\StudentRegister\\Registration.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\homeWork3\\homeWork3\\Views\\StudentRegister\\Registration.cshtml",
+              "RelativeToolTip": "homeWork3\\Views\\StudentRegister\\Registration.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAwDQAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-18T03:43:47.297Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

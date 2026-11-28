@@ -1,0 +1,46 @@
+@model EmployeeModel
+
+@{
+    ViewData["Title"] = "Employee Registration";
+}
+
+<h2 class="text-center text-primary fw-bold mb-4">Employee Registration</h2>
+
+<div class="container p-4 bg-white shadow rounded-4" style="max-width: 500px;">
+    @if (ViewBag.SuccessMessage != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="bi bi-check-circle me-1"></i> @ViewBag.SuccessMessage
+        </div>
+    }
+
+    <form method="post">
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold" asp-for="fullName"></label>
+            <input type="text" class="form-control" placeholder="Enter your name" asp-for="fullName" />
+            <span asp-validation-for="fullName" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold" asp-for="email"></label>
+            <input type="email" class="form-control" placeholder="Enter your email" asp-for="email" />
+            <span asp-validation-for="email" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold" asp-for="salary"></label>
+            <input type="number" class="form-control" placeholder="Enter your salary" asp-for="salary" />
+            <span asp-validation-for="salary" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 fw-semibold mt-2">Submit</button>
+    </form>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
+
+

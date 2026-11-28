@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\ProductManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C06E57D6-A180-4845-AF2F-B0262C0A98CE}|ProductManagement\\ProductManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\productmanagement\\productmanagement\\data\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C06E57D6-A180-4845-AF2F-B0262C0A98CE}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\data\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C06E57D6-A180-4845-AF2F-B0262C0A98CE}|ProductManagement\\ProductManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\productmanagement\\productmanagement\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C06E57D6-A180-4845-AF2F-B0262C0A98CE}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C06E57D6-A180-4845-AF2F-B0262C0A98CE}|ProductManagement\\ProductManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\productmanagement\\productmanagement\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C06E57D6-A180-4845-AF2F-B0262C0A98CE}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C06E57D6-A180-4845-AF2F-B0262C0A98CE}|ProductManagement\\ProductManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\productmanagement\\productmanagement\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C06E57D6-A180-4845-AF2F-B0262C0A98CE}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C06E57D6-A180-4845-AF2F-B0262C0A98CE}|ProductManagement\\ProductManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\productmanagement\\productmanagement\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C06E57D6-A180-4845-AF2F-B0262C0A98CE}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\ProductManagement\\ProductManagement\\Views\\product\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProductManagement\\Views\\product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\ProductManagement\\ProductManagement\\Views\\product\\Index.cshtml",
+              "RelativeToolTip": "ProductManagement\\Views\\product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T16:51:50.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\ProductManagement\\ProductManagement\\Views\\product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProductManagement\\Views\\product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\ProductManagement\\ProductManagement\\Views\\product\\Edit.cshtml",
+              "RelativeToolTip": "ProductManagement\\Views\\product\\Edit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T16:50:53.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\ProductManagement\\ProductManagement\\Data\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Data\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\ProductManagement\\ProductManagement\\Data\\Entities\\Product.cs",
+              "RelativeToolTip": "ProductManagement\\Data\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T16:49:22.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\ProductManagement\\ProductManagement\\Views\\product\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProductManagement\\Views\\product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\ProductManagement\\ProductManagement\\Views\\product\\Create.cshtml",
+              "RelativeToolTip": "ProductManagement\\Views\\product\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T16:46:48.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "productController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\ProductManagement\\ProductManagement\\Controllers\\productController.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Controllers\\productController.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\ProductManagement\\ProductManagement\\Controllers\\productController.cs",
+              "RelativeToolTip": "ProductManagement\\Controllers\\productController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAA7wE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T16:02:04.163Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

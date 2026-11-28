@@ -1,0 +1,39 @@
+﻿@model List<Product>
+
+@if(TempData["Success"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Success"].ToString()
+    </div>
+}
+
+<div class= "row">
+    <div class="col-md-10">
+        <h4 class="text-center text-bg-success">Product List</h4>
+    </div>
+
+    <div class="col-md-2">
+        <a asp-controller="Product" asp-action="Create" class="btn btn-close-white">Add Product</a>
+    </div>
+</div>
+
+<table class="table table-bordered bg-success">
+    <tr>
+        <th>Product Id</th>
+        <th>Product Name</th>
+        <th>Product Category</th>
+        <th>Actions</th>
+    </tr>
+    @foreach (var product in Model)
+    {
+        <tr>
+            <td>@product.ProductId</td>
+            <td>@product.ProductName</td>
+            <td class="bg-gradient">@product.Category</td>
+            <td>
+                <a asp-controller="Product" asp-action="Edit" asp-route-Pid="@product.ProductId" class="btn btn-warning">Edit</a>
+                <a asp-controller="Product" asp-action="Delete" asp-route-Pid="@product.ProductId" class="btn btn-danger">Delete</a>
+           </td>
+        </tr>
+    }
+</table>

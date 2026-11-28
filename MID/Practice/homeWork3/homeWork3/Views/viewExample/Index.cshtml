@@ -1,0 +1,97 @@
+﻿@{
+    Layout = "_Layout - Copy";
+    ViewData["Title"] = "viewExample";
+    // int start = 1;
+    // int end = 10;
+
+    int start = Int32.Parse(ViewBag.Start.ToString());
+    int end = Int32.Parse(ViewBag.End.ToString());
+}
+
+<p>This is a Paragraph</p>
+<div>
+    @Model
+</div>
+<div>This is a div</div>
+
+
+@* 
+<ul>
+    @{
+        @for (int i = 1; i <= 100; i++)
+        {
+            <li>item @i</li>
+
+        }
+    }
+</ul> *@
+
+
+@* <ul>
+    @for (int i =1; i<=10; i++)
+    {
+        if (i % 2 == 0)
+        {
+            <li>item @i</li>
+        }
+    }
+</ul> *@
+
+
+@* <ul>
+    @for(int i = start; i <=end; i++)
+    {
+        if(i % 2 == 0)
+        {
+            <li>item @i</li>
+        }
+    }
+</ul> *@
+
+<ul>
+    @for(int i = start; i<=end; i++)
+    {
+        if(i % 2 == 0)
+        {
+            <li>item @i</li>
+            
+        }
+    }
+</ul>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Name</th>
+        <th>id</th>
+        <th>Cgpa</th>
+    </tr>
+
+    <tr>
+        <td>shuvo</td>
+        <td>1</td>
+        <td>3.50</td>
+    </tr>
+
+    <tr>
+        <td>Rupa</td>
+        <td>2</td>
+        <td>3.70</td>
+    </tr>
+
+</table>
+
+
+<table class="table table-bordered">
+    @for(int i = start; i<=end; i++)
+    {
+        <tr>
+            <td>row @i</td>
+        </tr>
+    }
+</table>
+
+@section Submenu 
+{
+    <a href="#" class="btn btn-primary">Test</a>
+
+}

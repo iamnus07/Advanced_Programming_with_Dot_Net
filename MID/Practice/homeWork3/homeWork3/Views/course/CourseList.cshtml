@@ -1,0 +1,14 @@
+﻿<h1>@ViewBag.Title</h1>
+
+<ul>
+    @for(int i =1; i <= 4; i++)
+    {
+        <li>
+            <a asp-controller = "course" asp-action = "details" asp-route-id = "@i"> Course @i </a>
+        </li>
+ 
+        
+    }
+
+   
+</ul>

@@ -1,0 +1,35 @@
+﻿@model List<Major>
+
+<h4>Major List</h4>
+
+<table class=" table table-bordered">
+    
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Total Credits</th>
+        <th>Total Tiuition Fees</th> 
+        <th>Per Credit Fee</th>
+    </tr>
+
+    @foreach (var major in Model)
+    {
+        if (major.TotalTiutionFee / major.TotalCredit > 6000 && major.TotalCredit>150)
+        {
+            <tr>
+                <td>@major.Id</td>
+                <td>@major.Title</td>
+                <td>@major.TotalCredit</td>
+                <td>@major.TotalTiutionFee</td>
+
+                <td>
+                    @(major.TotalTiutionFee / major.TotalCredit)
+                </td>
+            </tr>
+            
+        }
+    }
+
+
+</table>
+
