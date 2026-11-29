@@ -7,8 +7,10 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 
 // Configure DbContext with connection string from appsettings.json
+var cs = builder.Configuration.GetConnectionString("LibraryDbContext");
+
 builder.Services.AddDbContext<LibraryDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("LibraryDBContext")));
+    options.UseSqlServer(cs));
 
 var app = builder.Build();
 

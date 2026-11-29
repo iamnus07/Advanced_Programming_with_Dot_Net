@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using Labtask2_51568.Data.Entities;
 using Microsoft.EntityFrameworkCore;
@@ -19,12 +19,7 @@ public partial class LibraryDbContext : DbContext
     public virtual DbSet<Book> Books { get; set; }
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-    {
-        if (!optionsBuilder.IsConfigured)
-        {
-            optionsBuilder.UseSqlServer("Name=LibraryDBContext");
-        }
-    }
+        => optionsBuilder.UseSqlServer("Name=LibraryDbContext");
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -32,7 +27,6 @@ public partial class LibraryDbContext : DbContext
         {
             entity.ToTable("Book");
 
-            entity.Property(e => e.BookId).ValueGeneratedNever();
             entity.Property(e => e.Author).HasMaxLength(250);
             entity.Property(e => e.Title).HasMaxLength(250);
         });

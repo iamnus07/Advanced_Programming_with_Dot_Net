@@ -1,26 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\Labtask2_51568\\",
+  "WorkspaceRootPath": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\Labtask2_51568\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\labtask2_51568\\labtask2_51568\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|solutionrelative:labtask2_51568\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\lab task\\labtask2_51568\\labtask2_51568\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|solutionrelative:labtask2_51568\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\labtask2_51568\\labtask2_51568\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|solutionrelative:labtask2_51568\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\labtask2_51568\\labtask2_51568\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\lab task\\labtask2_51568\\labtask2_51568\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|solutionrelative:labtask2_51568\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\labtask2_51568\\labtask2_51568\\data\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|solutionrelative:labtask2_51568\\data\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\ProductManagement\\ProductManagement\\Controllers\\productController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\labtask2_51568\\labtask2_51568\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|solutionrelative:labtask2_51568\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\lab task\\labtask2_51568\\labtask2_51568\\data\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{253584A0-89EB-48B8-9D23-76367259BBBF}|Labtask2_51568\\Labtask2_51568.csproj|solutionrelative:labtask2_51568\\data\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -51,66 +46,53 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\Labtask2_51568\\Labtask2_51568\\Views\\Book\\Index.cshtml",
-              "RelativeDocumentMoniker": "Labtask2_51568\\Views\\Book\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\Labtask2_51568\\Labtask2_51568\\Views\\Book\\Index.cshtml",
-              "RelativeToolTip": "Labtask2_51568\\Views\\Book\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\Labtask2_51568\\Labtask2_51568\\Views\\Book\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Labtask2_51568\\Views\\Book\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\Labtask2_51568\\Labtask2_51568\\Views\\Book\\Edit.cshtml",
+              "RelativeToolTip": "Labtask2_51568\\Views\\Book\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-17T06:00:30.801Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\Labtask2_51568\\Labtask2_51568\\Program.cs",
-              "RelativeDocumentMoniker": "Labtask2_51568\\Program.cs",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\Labtask2_51568\\Labtask2_51568\\Program.cs",
-              "RelativeToolTip": "Labtask2_51568\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T05:40:22.929Z",
+              "WhenOpened": "2026-11-29T03:57:40.231Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Book.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\Labtask2_51568\\Labtask2_51568\\Data\\Entities\\Book.cs",
-              "RelativeDocumentMoniker": "Labtask2_51568\\Data\\Entities\\Book.cs",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\Labtask2_51568\\Labtask2_51568\\Data\\Entities\\Book.cs",
-              "RelativeToolTip": "Labtask2_51568\\Data\\Entities\\Book.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Title": "LibraryDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\Labtask2_51568\\Labtask2_51568\\Data\\LibraryDbContext.cs",
+              "RelativeDocumentMoniker": "Labtask2_51568\\Data\\LibraryDbContext.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\Labtask2_51568\\Labtask2_51568\\Data\\LibraryDbContext.cs",
+              "RelativeToolTip": "Labtask2_51568\\Data\\LibraryDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T05:22:16.449Z",
+              "WhenOpened": "2026-11-29T03:52:13.883Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "BookController.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\Labtask2_51568\\Labtask2_51568\\Controllers\\BookController.cs",
-              "RelativeDocumentMoniker": "Labtask2_51568\\Controllers\\BookController.cs",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\Labtask2_51568\\Labtask2_51568\\Controllers\\BookController.cs",
-              "RelativeToolTip": "Labtask2_51568\\Controllers\\BookController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBAAAAAlAAAAAAAAAA==",
+              "Title": "productController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\ProductManagement\\ProductManagement\\Controllers\\productController.cs",
+              "RelativeDocumentMoniker": "..\\ProductManagement\\ProductManagement\\Controllers\\productController.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\ProductManagement\\ProductManagement\\Controllers\\productController.cs",
+              "RelativeToolTip": "..\\ProductManagement\\ProductManagement\\Controllers\\productController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAswEwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T05:19:22.265Z",
+              "WhenOpened": "2026-11-29T03:33:50.756Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\Labtask2_51568\\Labtask2_51568\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "Labtask2_51568\\appsettings.Development.json",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\Labtask2_51568\\Labtask2_51568\\appsettings.Development.json",
-              "RelativeToolTip": "Labtask2_51568\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-17T05:00:17.888Z",
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\Labtask2_51568\\Labtask2_51568\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Labtask2_51568\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\Labtask2_51568\\Labtask2_51568\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Labtask2_51568\\Controllers\\BookController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAswDkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T05:19:22.265Z",
               "EditorCaption": ""
             }
           ]

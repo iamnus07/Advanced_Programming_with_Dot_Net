@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Labtask2_51568")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd9d8f5079aa4760f987bef68109361c9bf3b8a7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1a0ec5ac7d48ad6bd7a69b36c579dc9e562abd11")]
 [assembly: System.Reflection.AssemblyProductAttribute("Labtask2_51568")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Labtask2_51568")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
