@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "zWxPkQ0NNw8=",
+  "dgSpecHash": "kNVa+ira4OE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\UniversityManagement.csproj",
+  "projectFilePath": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\UniversityManagement\\UniversityManagement\\UniversityManagement.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Asus\\.nuget\\packages\\azure.core\\1.41.0\\azure.core.1.41.0.nupkg.sha512",
     "C:\\Users\\Asus\\.nuget\\packages\\azure.identity\\1.12.1\\azure.identity.1.12.1.nupkg.sha512",

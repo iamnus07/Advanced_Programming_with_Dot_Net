@@ -1,38 +1,29 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\",
+  "WorkspaceRootPath": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\UniversityManagement\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\universitymanagement\\universitymanagement\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\lab task\\universitymanagement\\universitymanagement\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\universitymanagement\\universitymanagement\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\universitymanagement\\universitymanagement\\data\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\data\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\universitymanagement\\universitymanagement\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\universitymanagement\\universitymanagement\\data\\universitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\data\\universitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\universitymanagement\\universitymanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\universitymanagement\\universitymanagement\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\lab task\\universitymanagement\\universitymanagement\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\code\\universitymanagement\\universitymanagement\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\lab task\\universitymanagement\\universitymanagement\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\lab task\\universitymanagement\\universitymanagement\\data\\universitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\data\\universitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\ProductManagement\\ProductManagement\\Controllers\\productController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|c:\\users\\asus\\onedrive - american international university-bangladesh\\aiub\\fall-26\\advanced programming with dot net\\mid\\lab task\\universitymanagement\\universitymanagement\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{515CA4BF-5C4B-4CD6-B8AA-F6D8DDE46202}|UniversityManagement\\UniversityManagement.csproj|solutionrelative:universitymanagement\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,7 +33,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,106 +53,80 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Views\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "UniversityManagement\\Views\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Views\\_ViewImports.cshtml",
-              "RelativeToolTip": "UniversityManagement\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\UniversityManagement\\UniversityManagement\\Views\\student\\Edit.cshtml",
+              "RelativeDocumentMoniker": "UniversityManagement\\Views\\student\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\UniversityManagement\\UniversityManagement\\Views\\student\\Edit.cshtml*",
+              "RelativeToolTip": "UniversityManagement\\Views\\student\\Edit.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-28T08:06:38.724Z",
+              "WhenOpened": "2026-11-29T03:03:34.747Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Views\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "UniversityManagement\\Views\\_ViewStart.cshtml",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Views\\_ViewStart.cshtml",
-              "RelativeToolTip": "UniversityManagement\\Views\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "UniversityDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\UniversityManagement\\UniversityManagement\\Data\\UniversityDbContext.cs",
+              "RelativeDocumentMoniker": "UniversityManagement\\Data\\UniversityDbContext.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\UniversityManagement\\UniversityManagement\\Data\\UniversityDbContext.cs",
+              "RelativeToolTip": "UniversityManagement\\Data\\UniversityDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T02:57:32.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\UniversityManagement\\UniversityManagement\\Views\\student\\Create.cshtml",
+              "RelativeDocumentMoniker": "UniversityManagement\\Views\\student\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\UniversityManagement\\UniversityManagement\\Views\\student\\Create.cshtml",
+              "RelativeToolTip": "UniversityManagement\\Views\\student\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwBYAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-28T08:06:36.497Z",
+              "WhenOpened": "2026-11-29T02:41:49.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "productController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\ProductManagement\\ProductManagement\\Controllers\\productController.cs",
+              "RelativeDocumentMoniker": "..\\ProductManagement\\ProductManagement\\Controllers\\productController.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\ProductManagement\\ProductManagement\\Controllers\\productController.cs",
+              "RelativeToolTip": "..\\ProductManagement\\ProductManagement\\Controllers\\productController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T02:39:37.842Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Student.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Data\\Entities\\Student.cs",
-              "RelativeDocumentMoniker": "UniversityManagement\\Data\\Entities\\Student.cs",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Data\\Entities\\Student.cs",
-              "RelativeToolTip": "UniversityManagement\\Data\\Entities\\Student.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T08:05:34.241Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Views\\student\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\UniversityManagement\\UniversityManagement\\Views\\student\\Index.cshtml",
               "RelativeDocumentMoniker": "UniversityManagement\\Views\\student\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Views\\student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\UniversityManagement\\UniversityManagement\\Views\\student\\Index.cshtml",
               "RelativeToolTip": "UniversityManagement\\Views\\student\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABoAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-28T07:50:47.932Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "studentController.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Controllers\\studentController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\UniversityManagement\\UniversityManagement\\Controllers\\studentController.cs",
               "RelativeDocumentMoniker": "UniversityManagement\\Controllers\\studentController.cs",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Controllers\\studentController.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\Lab Task\\UniversityManagement\\UniversityManagement\\Controllers\\studentController.cs",
               "RelativeToolTip": "UniversityManagement\\Controllers\\studentController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCcAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T07:45:42.003Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Program.cs",
-              "RelativeDocumentMoniker": "UniversityManagement\\Program.cs",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Program.cs",
-              "RelativeToolTip": "UniversityManagement\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T07:42:25.554Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "UniversityDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Data\\UniversityDbContext.cs",
-              "RelativeDocumentMoniker": "UniversityManagement\\Data\\UniversityDbContext.cs",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\Data\\UniversityDbContext.cs",
-              "RelativeToolTip": "UniversityManagement\\Data\\UniversityDbContext.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBIAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T07:39:01.129Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "UniversityManagement\\appsettings.Development.json",
-              "ToolTip": "C:\\Users\\Asus\\OneDrive - American International University-Bangladesh\\AIUB\\FALL-26\\ADVANCED PROGRAMMING WITH DOT NET\\MID\\CODE\\UniversityManagement\\UniversityManagement\\appsettings.Development.json",
-              "RelativeToolTip": "UniversityManagement\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-28T07:26:59.139Z",
               "EditorCaption": ""
             }
           ]

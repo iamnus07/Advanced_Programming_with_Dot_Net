@@ -19,19 +19,16 @@ public partial class UniversityDbContext : DbContext
     public virtual DbSet<Student> Students { get; set; }
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        => optionsBuilder.UseSqlServer("Name=UniversityDBContext");
+        => optionsBuilder.UseSqlServer("Name=UniversityDbContext");
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.Entity<Student>(entity =>
         {
-            entity
-                .HasNoKey()
-                .ToTable("Student");
+            entity.ToTable("Student");
 
             entity.Property(e => e.Email).HasMaxLength(250);
             entity.Property(e => e.FullName).HasMaxLength(250);
-            entity.Property(e => e.StudentId).ValueGeneratedOnAdd();
         });
 
         OnModelCreatingPartial(modelBuilder);

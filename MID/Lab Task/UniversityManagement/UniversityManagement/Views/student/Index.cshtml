@@ -1,10 +1,21 @@
 ﻿@model List<Student>
 
+<div class="row">
+    <div class="col-md-10">
+        <h4 class="text-center">Student List</h4>
+    </div>
+
+    <div class="col-md-2">
+        <a asp-controller="Student" asp-action="Create" class="btn btn-primary">Add Student</a>
+    </div>
+</div>
+
 <table class=" table table-bordered">
     <tr>
         <th>ID</th>
         <th>Name</th>
         <th>Email</th>
+        <th>Actions</th>
     </tr>
 
     @foreach (var student in Model)
@@ -13,6 +24,10 @@
             <td>@student.StudentId</td>
             <td>@student.FullName</td>
             <td>@student.Email</td>
+            <td class="align-middle">
+                <a asp-controller="Student" asp-action="Edit" asp-route-Sid="@student.StudentId" class="btn btn-sm btn-warning">Edit</a>
+                <a asp-controller="Student" asp-action="Delete" asp-route-Sid="@student.StudentId" class="btn btn-sm btn-danger">Delete</a>
+            </td>
         </tr>
     }
 </table>
