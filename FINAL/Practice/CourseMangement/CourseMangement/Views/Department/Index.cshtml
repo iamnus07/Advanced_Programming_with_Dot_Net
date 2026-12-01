@@ -1,0 +1,35 @@
+﻿@model List<Department>
+
+    <div class="row">
+        <div class="col-md-10">
+            <h4>Department List</h4>
+        </div>
+
+        <div class="col-md-2 float-end">
+        <a asp-controller="Department" asp-action="Create" class="btn btn-success"> New Department</a>
+        </div>
+    
+    </div>
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Department ID</th>
+                <th>Department Name</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var department in Model)
+            {
+                <tr>
+                    <td>@department.DepartmentId</td>
+                    <td>@department.DepartmentName</td>
+                    <td>
+                        <a asp-controller="Department" asp-action="Edit" asp-route-Did="@department.DepartmentId" class="btn btn-primary">Edit</a>
+                        <a asp-controller="Department" asp-action="Delete" asp-route-Did="@department.DepartmentId" class="btn btn-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>

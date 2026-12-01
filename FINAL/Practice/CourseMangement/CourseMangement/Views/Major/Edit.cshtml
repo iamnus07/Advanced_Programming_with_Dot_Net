@@ -1,0 +1,33 @@
+﻿@model Major
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Success"].ToString()
+    </div>
+}
+
+<h4> Edit Major </h4>
+<form method="post" asp-controller="Major" asp-action="Edit">
+    <div class=" mb-3">
+        <label asp-for="MajorId" class="form-label"></label>
+        <input readonly="readonly" asp-for="MajorId" class="form-control" />
+        <span asp-validation-for="MajorId" class="bg-danger"></span>
+    </div>
+    <div class=" mb-3">
+        <label asp-for="MajorName" class="form-label"></label>
+        <input type="text" asp-for="MajorName" class="form-control" />
+        <span asp-validation-for="MajorName" class="bg-danger"></span>
+    </div>
+    <div class=" mb-3">
+        <label asp-for="TotalCredit" class="form-label"></label>
+        <input type="number" asp-for="TotalCredit" class="form-control" />
+        <span asp-validation-for="TotalCredit" class="bg-danger"></span>
+    </div>
+    <div class=" mb-3">
+        <label asp-for="TotalTuitionFee" class="form-label"></label>
+        <input type="number" asp-for="TotalTuitionFee" class="form-control" />
+        <span asp-validation-for="TotalTuitionFee" class="bg-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-info">Save</button>
+</form>
