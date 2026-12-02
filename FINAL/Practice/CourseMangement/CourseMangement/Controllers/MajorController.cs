@@ -1,6 +1,7 @@
 ﻿using DepartmentMangement.Data;
 using DepartmentMangement.Data.Entities;
 using Microsoft.AspNetCore.Mvc;
+using System.Numerics;
 
 namespace DepartmentMangement.Controllers
 {
@@ -18,6 +19,7 @@ namespace DepartmentMangement.Controllers
 
             return View(majors);
         }
+
 
         public IActionResult Details(int Mid)
         {
@@ -93,5 +95,71 @@ namespace DepartmentMangement.Controllers
             }
             return RedirectToAction("Index");
         }
+
+        /*https://localhost:7174/Major/DifferentResult?type=3*/
+
+        public IActionResult DifferentResult(int type)
+        {
+            switch (type)
+            {
+                case 1:
+                    var m1 = _context.Majors.ToList();
+                    var c1 = m1.Where(e=>e.TotalCredit>140).ToList();
+                    return Json(c1);
+                case 2:
+                    var m2 = _context.Majors;
+                    var c2 = m2.Where(e => e.TotalCredit > 140).ToList();
+                    return Json(c2);
+                case 3:
+                    //var m3 = _context.Majors.FirstOrDefault();
+                    //var m3 = _context.Majors.FirstOrDefault(e => e.MajorId ==2)
+                    var m3 = _context.Majors.FirstOrDefault(e => e.MajorName == "IPE");
+                    //First or default null ebong first element return kore 
+                    return Json(m3);
+                case 4:
+                    var m4 = _context.Majors.First();
+                    //only first element return kore, jodi kono element na thake tahole exception throw kore.
+                    return Json(m4);
+                case 5:
+                    var m5 = _context.Majors.SingleOrDefault(e => e.MajorId == 2);
+                    //Single or default null ebong single element return kore . always implement in primary column
+                    return Json(m5);
+                case 6:
+                    var m6 = _context.Majors.Single(e => e.MajorId == 2);
+                    //Single only single element return kore, jodi kono element na thake tahole exception throw kore.
+                    return Json(m6);
+                case 7:
+                    var m7 = _context.Majors.Count(e => e.TotalCredit>140);
+                    return Json(m7);
+
+                case 8:
+                    var m8 = _context.Majors.Max(e => e.TotalTuitionFee);
+                    return Json(m8);
+                case 9:
+                    var m9 = _context.Majors.Min(e => e.TotalTuitionFee);
+                    return Json(m9);
+                case 10:
+                    var m10 = _context.Majors.Average(e => e.TotalTuitionFee);
+                    return Json(m10);
+                case 11:
+                    var m11 = _context.Majors.Sum(e => e.TotalTuitionFee);
+                    return Json(m11);
+                case 12:
+                    var m12 =_context.Majors.Where(e => e.TotalCredit>140).Sum(e => e.TotalTuitionFee);
+                    return Json(m12);
+                case 13:
+
+                    //var m13 = _context.Majors.Where(e => e.TotalCredit > 140).Average(e => e.TotalTuitionFee);
+                    var m13 = _context.Majors.Where(e => e.TotalCredit > 140).Select(e => new { e.MajorId ,e.MajorName });
+
+                    return Json(m13);
+
+
+                default:
+                    return NotFound();
+            }
+        }
+
+       
     }
 }
