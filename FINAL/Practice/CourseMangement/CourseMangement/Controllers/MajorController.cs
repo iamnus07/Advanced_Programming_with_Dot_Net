@@ -1,6 +1,8 @@
 ﻿using DepartmentMangement.Data;
 using DepartmentMangement.Data.Entities;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Identity.Client;
 using System.Numerics;
 
 namespace DepartmentMangement.Controllers
@@ -9,7 +11,7 @@ namespace DepartmentMangement.Controllers
     {
         public IActionResult Index()
         {
-            var majors=_context.Majors.ToList().Where(e=>e.PerCreditFee>=8500).ToList();
+            var majors = _context.Majors.ToList().Where(e => e.PerCreditFee >= 8500).ToList();
 
             //var majors = _context.Majors.Where(e => e.TotalTuitionFee / e.TotalCredit >= 8500).ToList();
             //tolist function er kaj hocche query ta ke list e convert kora.
@@ -106,7 +108,7 @@ namespace DepartmentMangement.Controllers
             {
                 case 1:
                     var m1 = _context.Majors.ToList();
-                    var c1 = m1.Where(e=>e.TotalCredit>140).ToList();
+                    var c1 = m1.Where(e => e.TotalCredit > 140).ToList();
                     return Json(c1);
                 case 2:
                     var m2 = _context.Majors;
@@ -131,7 +133,7 @@ namespace DepartmentMangement.Controllers
                     //Single only single element return kore, jodi kono element na thake tahole exception throw kore.
                     return Json(m6);
                 case 7:
-                    var m7 = _context.Majors.Count(e => e.TotalCredit>140);
+                    var m7 = _context.Majors.Count(e => e.TotalCredit > 140);
                     return Json(m7);
 
                 case 8:
@@ -147,12 +149,12 @@ namespace DepartmentMangement.Controllers
                     var m11 = _context.Majors.Sum(e => e.TotalTuitionFee);
                     return Json(m11);
                 case 12:
-                    var m12 =_context.Majors.Where(e => e.TotalCredit>140).Sum(e => e.TotalTuitionFee);
+                    var m12 = _context.Majors.Where(e => e.TotalCredit > 140).Sum(e => e.TotalTuitionFee);
                     return Json(m12);
                 case 13:
 
                     //var m13 = _context.Majors.Where(e => e.TotalCredit > 140).Average(e => e.TotalTuitionFee);
-                    var m13 = _context.Majors.Where(e => e.TotalCredit > 140).Select(e => new { e.MajorId ,e.MajorName });
+                    var m13 = _context.Majors.Where(e => e.TotalCredit > 140).Select(e => new { e.MajorId, e.MajorName });
 
                     return Json(m13);
 
@@ -161,8 +163,29 @@ namespace DepartmentMangement.Controllers
                     return NotFound();
 
             }
-        }
 
-       
+
+        }
+        public IActionResult Different()
+        {
+            var majors = _context.Majors.AsNoTracking().FirstOrDefault(e => e.MajorId == 12);
+            //daatabase change korbe na only update in user interface 
+            if (majors != null)
+            {
+                majors.TotalCredit = majors.TotalCredit + 5;
+            }
+
+            var dept = _context.Departments.FirstOrDefault(e => e.DepartmentId == 1);
+            //Change the Database
+            if (dept != null)
+            {
+                dept.DepartmentName = "Updated  Name";
+            }
+
+            _context.SaveChanges();
+            return Json("Success");
+
+
+        }
     }
 }
