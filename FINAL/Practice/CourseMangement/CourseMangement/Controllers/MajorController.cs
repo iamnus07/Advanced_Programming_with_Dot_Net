@@ -9,7 +9,9 @@ namespace DepartmentMangement.Controllers
     {
         public IActionResult Index()
         {
-            var majors = _context.Majors.Where(e => e.TotalTuitionFee / e.TotalCredit >= 8500).ToList();
+            var majors=_context.Majors.ToList().Where(e=>e.PerCreditFee>=8500).ToList();
+
+            //var majors = _context.Majors.Where(e => e.TotalTuitionFee / e.TotalCredit >= 8500).ToList();
             //tolist function er kaj hocche query ta ke list e convert kora.
             //mane jodi kono query result thake tahole setake list e convert kore return korbe. 
 
@@ -157,6 +159,7 @@ namespace DepartmentMangement.Controllers
 
                 default:
                     return NotFound();
+
             }
         }
 
