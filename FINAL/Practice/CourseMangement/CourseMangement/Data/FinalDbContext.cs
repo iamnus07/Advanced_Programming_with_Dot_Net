@@ -37,9 +37,15 @@ public partial class FinalDbContext : DbContext
             entity.ToTable("Major");
 
             entity.Property(e => e.MajorId).HasColumnName("MajorID");
+            entity.Property(e => e.DepartmentId).HasColumnName("DepartmentID");
             entity.Property(e => e.MajorName).HasMaxLength(250);
             entity.Property(e => e.TotalCredit).HasColumnType("decimal(18, 2)");
             entity.Property(e => e.TotalTuitionFee).HasColumnType("decimal(18, 2)");
+
+            entity.HasOne(d => d.Department).WithMany(p => p.Majors)
+                .HasForeignKey(d => d.DepartmentId)
+                .OnDelete(DeleteBehavior.ClientSetNull)
+                .HasConstraintName("FK_Major_Department");
         });
 
         OnModelCreatingPartial(modelBuilder);

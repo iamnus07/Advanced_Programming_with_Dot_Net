@@ -16,6 +16,7 @@
             <tr>
                 <th>Department ID</th>
                 <th>Department Name</th>
+                <th>Majors Name</th>
                 <th>Action</th>
             </tr>
         </thead>
@@ -25,6 +26,12 @@
                 <tr>
                     <td>@department.DepartmentId</td>
                     <td>@department.DepartmentName</td>
+                    <td>
+                        @foreach (var major in department.Majors)
+                        {
+                        <span>@major.MajorName <br /></span>
+                        }
+                    </td>
                     <td>
                         <a asp-controller="Department" asp-action="Edit" asp-route-Did="@department.DepartmentId" class="btn btn-primary">Edit</a>
                         <a asp-controller="Department" asp-action="Delete" asp-route-Did="@department.DepartmentId" class="btn btn-danger">Delete</a>

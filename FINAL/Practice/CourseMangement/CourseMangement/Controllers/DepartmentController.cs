@@ -1,6 +1,7 @@
 ﻿using DepartmentMangement.Data;
 using DepartmentMangement.Data.Entities;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using static System.Net.Mime.MediaTypeNames;
 
 namespace DepartmentMangement.Controllers
@@ -9,7 +10,7 @@ namespace DepartmentMangement.Controllers
     {
         public IActionResult Index()
         {
-            var departments = _context.Departments.ToList();
+            var departments = _context.Departments.Include(d => d.Majors).ToList();
             return View(departments);
         }
         [HttpGet]

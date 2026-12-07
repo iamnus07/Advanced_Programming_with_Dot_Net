@@ -19,6 +19,7 @@
             <th>Total Credit</th>
             <th>Total Tuition Fee</th>
             <th>Per Credit Fee</th>
+            <th>Department Name</th>
             <th>Actions</th>
         </tr>
 
@@ -30,6 +31,7 @@
                 <td>@item.TotalCredit</td>
                 <td>@item.TotalTuitionFee</td>
                 <td>@item.PerCreditFee</td>
+                <td>@item.Department.DepartmentName</td>
                 <td>
                     <a asp-controller="Major" asp-action="Edit" asp-route-Mid="@item.MajorId" class="btn btn-primary">Edit</a> |
                     <a asp-controller="Major" asp-action="Details" asp-route-Mid="@item.MajorId" class="btn btn-info">Details</a> |
