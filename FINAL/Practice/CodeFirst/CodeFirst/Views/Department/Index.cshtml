@@ -1,0 +1,22 @@
+﻿@model List<Department>
+
+    <table class="table table-bordered"> 
+        <tr>
+            <th>Id</th>
+            <th>Title</th>
+            <th>Course Count</th>
+            
+        </tr>
+
+        
+            @foreach(var department in Model)
+            {
+                <tr>
+                    <td>@department.ID</td>
+                    <td>@department.Title</td>
+                    <td>@department.CourseCount</td>
+                </tr>
+            }
+       
+
+    </table>

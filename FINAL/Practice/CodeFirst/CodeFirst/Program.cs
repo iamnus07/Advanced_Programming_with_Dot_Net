@@ -1,7 +1,14 @@
+using CodeFirst.Student;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+var cs = builder.Configuration.GetConnectionString("cfaDBContext");
+builder.Services.AddDbContext<cfaDBContext>(options =>
+    options.UseSqlServer(cs));
 
 var app = builder.Build();
 
